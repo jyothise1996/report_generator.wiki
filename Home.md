@@ -45,6 +45,67 @@ ask 3: JSON Parser - Decide/Create a JSON parser. We decided to use Google JSON 
 Task 4: Created our WIKI Page based on our first iteration
 
 
+Progress Report (OCT-5)
+During our last meeting we were stuck on extracting the required values from nested statements. This week we came up with an idea
+to extract those values. We created a JSON object, then retrived those values using the JSON object and passed it as a key.
+We also finished up the main wiki page on our git
+
+Roles
+Observer: Visshwak Jeyakumar
+Driver: Vishakha Singh, Johny Jyothise
+
+ Minutes of the Meeting from Oct 5th, 2022
+Attendees
+• Jyothise Johny
+• Visshwak Jeyakumar
+• Vishakha Singh
+
+Goals
+• Assigning future task cards
+• Nested values in the HashMap
+• Updating our Wiki Page
+
+Implementation Details:
+Task 1: Decide the goals of everyone and divide them.
+Task 2: For our second task,
+- Create a json object, retrieve particular value pass it as a key
+ -Using that json object as an object retrieve keys.
+Task 3: Created our WIKI Page based on our third iteration. 
+
+
+By the end of last week we were able to extract the required values from the JSON file and stored them in a hashmap as key value pairs.
+So, the next step we had to do was translate the values from the hashmap into a text file which would later be parsed on a latex parser.
+we extracted the list of objects associated with every key and then printed them in the text file. Also updated the wiki page.
+
+Roles:
+Observer: Johny Jyothise
+Driver: Vishakha Singh, Visshwak Jeyakumar
+
+ Minutes of the Meeting from Oct 12th, 2022
+
+Attendees
+• Jyothise Johny
+• Visshwak Jeyakumar
+• Vishakha Singh
+
+Goals
+• Assigning future task cards
+• Adding the keys and values of the HashMap in to the text file
+• Updating our Wiki Page
+
+Implementation Details:
+Task 1: Decide the goals of everyone and divide them.
+Task 2: For our second task,
+- Data is stored in the form of keys and value pairs. We iterate
+through the map using key set.
+ - For each key, we retrieve the list of objects associated with it and
+then print them in the text file
+Task 3: Created our WIKI Page based on our third iteration.
+
+Commits for this meeting:
+https://github.com/jyothise1996/report_generator/commit/
+feea1e2d49c1abae0ace1007f4aa48e0905034cc
+
 
 
 
