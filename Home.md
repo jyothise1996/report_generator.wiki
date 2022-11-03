@@ -81,7 +81,7 @@ Roles:
 Observer: Johny Jyothise
 Driver: Vishakha Singh, Visshwak Jeyakumar
 
- Minutes of the Meeting from Oct 12th, 2022
+Minutes of the Meeting from Oct 12th, 2022
 
 Attendees
 • Jyothise Johny
@@ -90,7 +90,7 @@ Attendees
 
 Goals
 • Assigning future task cards
-• Adding the keys and values of the HashMap in to the text file
+• Adding the keys and values from the HashMap into the text file
 • Updating our Wiki Page
 
 Implementation Details:
@@ -105,6 +105,33 @@ Task 3: Created our WIKI Page based on our third iteration.
 Commits for this meeting:
 https://github.com/jyothise1996/report_generator/commit/
 feea1e2d49c1abae0ace1007f4aa48e0905034cc
+
+Minutes of the Meeting from Oct 20th, 2022
+
+Attendees
+• Jyothise Johny
+• Visshwak Jeyakumar
+• Vishakha Singh
+
+Goals
+• Assigning future task cards
+• Formatting the tex file properly
+• Generating pdf from the tex file
+
+Implementation Details:
+Task 1: Decide the goals of everyone and divide them.
+Task 2: For our second task,
+ - We properly tried to format the tex file
+ - Used overleaf and the template provided by the professor to try to
+have a proper hierarchy
+- Task 3:Generated the pdf by hard coding the format
+
+Observer: Vishakha Singh
+Driver: Jyothise Johny, Visshwak Jeyakumar
+
+Commits for this meeting:
+https://github.com/jyothise1996/report_generator/commit/
+9de233b2d6418c853f5f682b6e0487b1549b25c1
 
 
 
