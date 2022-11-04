@@ -133,6 +133,34 @@ Commits for this meeting:
 https://github.com/jyothise1996/report_generator/commit/
 9de233b2d6418c853f5f682b6e0487b1549b25c1
 
+Minutes of the Meeting from Nov 4th, 2022
+
+Attendees
+• Jyothise Johny
+• Visshwak Jeyakumar
+• Vishakha Singh
+
+Goals
+• Assigning future task cards
+• Generating the pdf of the given document
+• Updating our Wiki Page
+
+Implementation Details:
+Task 1: Decide the goals of everyone and divide them.
+Task 2: For our second task,
+ - We hard coded the latex necessary values and generated the pdf
+ - We initially had a problem trying to figure out how to incorporate
+the special characters but with the help of our professor we
+were able to figure that out
+- Task 3: Created our WIKI Page based on our third iteration.
+
+Observer: Visshwak Jeyakumar
+Driver: Vishakha Singh, Johny Jyothise
+Commits for this meeting:
+
+https://github.com/jyothise1996/report_generator/commit/
+ef66dcafbc0d7cb41d5a019107d2a9da88587cdc
+
 
 
 
