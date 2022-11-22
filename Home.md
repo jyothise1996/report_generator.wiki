@@ -40,8 +40,8 @@ Goals
 
 Implementation Details: 
 Task 1: We set up our GIT profiles and set up a repository for the project. 
-Task 2: Decide the goals of everyone and divide them. T
-ask 3: JSON Parser - Decide/Create a JSON parser. We decided to use Google JSON parser. - Manually store values in a HashMap 
+Task 2: Decide the goals of everyone and divide them. 
+Task 3: JSON Parser - Decide/Create a JSON parser. We decided to use Google JSON parser. - Manually store values in a HashMap 
 Task 4: Created our WIKI Page based on our first iteration
 
 
@@ -54,7 +54,9 @@ Roles
 Observer: Visshwak Jeyakumar
 Driver: Vishakha Singh, Johny Jyothise
 
+
  Minutes of the Meeting from Oct 5th, 2022
+________________________________________
 Attendees
 • Jyothise Johny
 • Visshwak Jeyakumar
@@ -68,8 +70,8 @@ Goals
 Implementation Details:
 Task 1: Decide the goals of everyone and divide them.
 Task 2: For our second task,
-- Create a json object, retrieve particular value pass it as a key
- -Using that json object as an object retrieve keys.
+        - Create a json object, retrieve particular value pass it as a key
+        - Using that json object as an object retrieve keys.
 Task 3: Created our WIKI Page based on our third iteration. 
 
 
@@ -82,6 +84,7 @@ Observer: Johny Jyothise
 Driver: Vishakha Singh, Visshwak Jeyakumar
 
 Minutes of the Meeting from Oct 12th, 2022
+________________________________________
 
 Attendees
 • Jyothise Johny
@@ -96,10 +99,8 @@ Goals
 Implementation Details:
 Task 1: Decide the goals of everyone and divide them.
 Task 2: For our second task,
-- Data is stored in the form of keys and value pairs. We iterate
-through the map using key set.
- - For each key, we retrieve the list of objects associated with it and
-then print them in the text file
+        - Data is stored in the form of keys and value pairs. We iterate through the map using key set.
+        - For each key, we retrieve the list of objects associated with it and then print them in the text file
 Task 3: Created our WIKI Page based on our third iteration.
 
 Commits for this meeting:
@@ -107,6 +108,7 @@ https://github.com/jyothise1996/report_generator/commit/
 feea1e2d49c1abae0ace1007f4aa48e0905034cc
 
 Minutes of the Meeting from Oct 20th, 2022
+________________________________________
 
 Attendees
 • Jyothise Johny
@@ -122,9 +124,8 @@ Implementation Details:
 Task 1: Decide the goals of everyone and divide them.
 Task 2: For our second task,
  - We properly tried to format the tex file
- - Used overleaf and the template provided by the professor to try to
-have a proper hierarchy
-- Task 3:Generated the pdf by hard coding the format
+ - Used overleaf and the template provided by the professor to try to have a proper hierarchy
+Task 3:Generated the pdf by hard coding the format
 
 Observer: Vishakha Singh
 Driver: Jyothise Johny, Visshwak Jeyakumar
@@ -134,6 +135,7 @@ https://github.com/jyothise1996/report_generator/commit/
 9de233b2d6418c853f5f682b6e0487b1549b25c1
 
 Minutes of the Meeting from Nov 4th, 2022
+________________________________________
 
 Attendees
 • Jyothise Johny
@@ -149,18 +151,71 @@ Implementation Details:
 Task 1: Decide the goals of everyone and divide them.
 Task 2: For our second task,
  - We hard coded the latex necessary values and generated the pdf
- - We initially had a problem trying to figure out how to incorporate
-the special characters but with the help of our professor we
-were able to figure that out
+ - We initially had a problem trying to figure out how to incorporate the special characters but we were able to figure that out
 - Task 3: Created our WIKI Page based on our third iteration.
 
 Observer: Visshwak Jeyakumar
 Driver: Vishakha Singh, Johny Jyothise
-Commits for this meeting:
 
+Commits for this meeting:
 https://github.com/jyothise1996/report_generator/commit/
 ef66dcafbc0d7cb41d5a019107d2a9da88587cdc
 
+
+Minutes of the Meeting from Nov 10th, 2022
+________________________________________ 
+
+Attendees
+• Jyothise Johny
+• Visshwak Jeyakumar
+• Vishakha Singh
+
+Goals
+• Assigning future task cards
+• Code Formatting
+• Updating our Wiki Page
+
+Implementation Details:
+Task 1: Decide the goals of everyone and divide them.
+Task 2: For our second task,
+       - We had to format the code according to the document provided by the professor
+       - We used \begin{ffcode} to try to format the code and were successfully able to do so.
+       - One problem that still exists is trying to figure out how to make the \textunderscore part which is directly being parsed in this work.
+Task 3: Created our WIKI Page based on our previous iteration.
+
+Observer: Vishakha Singh
+Driver: Johny Jyothise, Visshwak Jeyakumar
+
+Commits for this meeting: https://github.com/jyothise1996/report_generator/commit/be8e19abee4e07c64dab9424f860936a644a98cf
+
+
+Minutes of the Meeting from Nov 16th, 2022
+________________________________________ 
+
+Attendees
+• Jyothise Johny
+• Visshwak Jeyakumar
+• Vishakha Singh
+
+Goals
+• Assigning future task cards
+• Code Formatting and also fixing the comment lines that were counted
+as a part of the code
+• Updating our Wiki Page
+
+Implementation Details:
+Task 1: Decide the goals of everyone and divide them.
+Task 2: For our second task,
+ - We had to format the code according to the document provided by the professor
+ - We used \begin{ffcode} to try to format the code and were successfully able to do so.
+ - we had to manually comment the lines in the JSON file for them to not show up in the code formatting
+Task 3: Created our WIKI Page based on our previous iteration.
+
+Observer: Johny Jyothise
+Driver: Vishakha Singh, Visshwak Jeyakumar
+
+Commits for this meeting: https://github.com/jyothise1996/report_generator/
+commit/0337baa110ceb49057c854b83e716ae85ac41253
 
 
 
