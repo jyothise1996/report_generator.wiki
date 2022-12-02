@@ -239,8 +239,8 @@ Task 2: For our second task,
 
 Task 3: Created our WIKI Page based on our third iteration.
 
-Observer: Johny Jyothise
-Driver: Vishakha Singh, Visshwak Jeyakumar
+Observer: Vishakha Singh
+Driver: Johny Jyothise, Visshwak Jeyakumar
 
 Commits for this meeting: https://github.com/jyothise1996/report_generator/commit/
 6c81f44525f2e1976e4e49a52522a852b54294a2
