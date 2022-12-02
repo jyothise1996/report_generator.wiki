@@ -218,6 +218,33 @@ Commits for this meeting: https://github.com/jyothise1996/report_generator/
 commit/0337baa110ceb49057c854b83e716ae85ac41253
 
 
+Minutes of the Meeting from  Dec 1,2022
+________________________________________ 
+
+Attendees
+• Jyothise Johny
+• Visshwak Jeyakumar
+• Vishakha Singh
+
+Goals
+• Assigning future task cards
+• Optimizing the code
+• Updating our Wiki Page
+
+Implementation Details:
+Task 1: Decide the goals of everyone and divide them.
+Task 2: For our second task,
+ - We refactored the code and added comments to it
+ - We added the leftover test cases.
+
+Task 3: Created our WIKI Page based on our third iteration.
+
+Observer: Johny Jyothise
+Driver: Vishakha Singh, Visshwak Jeyakumar
+
+Commits for this meeting: https://github.com/jyothise1996/report_generator/commit/
+6c81f44525f2e1976e4e49a52522a852b54294a2
+
 
 
 
